@@ -1,0 +1,912 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T18:11:09+09:00",
+  "is_holiday": false,
+  "market": "kr",
+  "payload": {
+    "bizdate": "20261204",
+    "foreign_inst": {
+      "buy": [
+        {
+          "code": "000660",
+          "combined_eok": -2438.6,
+          "foreign_eok": -2966.5,
+          "name": "SK하이닉스",
+          "orgn_eok": 527.9
+        },
+        {
+          "code": "005930",
+          "combined_eok": 886.4,
+          "foreign_eok": -577.0,
+          "name": "삼성전자",
+          "orgn_eok": 1463.4
+        },
+        {
+          "code": "028050",
+          "combined_eok": 268.0,
+          "foreign_eok": 255.3,
+          "name": "삼성E&A",
+          "orgn_eok": 12.7
+        },
+        {
+          "code": "068270",
+          "combined_eok": 232.7,
+          "foreign_eok": 378.4,
+          "name": "셀트리온",
+          "orgn_eok": -145.7
+        },
+        {
+          "code": "005935",
+          "combined_eok": 285.8,
+          "foreign_eok": 593.5,
+          "name": "삼성전자우",
+          "orgn_eok": -307.7
+        },
+        {
+          "code": "034730",
+          "combined_eok": 189.7,
+          "foreign_eok": 161.8,
+          "name": "SK",
+          "orgn_eok": 27.9
+        },
+        {
+          "code": "086790",
+          "combined_eok": 192.0,
+          "foreign_eok": 204.4,
+          "name": "하나금융지주",
+          "orgn_eok": -12.4
+        },
+        {
+          "code": "298040",
+          "combined_eok": 152.7,
+          "foreign_eok": 130.9,
+          "name": "효성중공업",
+          "orgn_eok": 21.8
+        },
+        {
+          "code": "000270",
+          "combined_eok": 153.7,
+          "foreign_eok": 210.8,
+          "name": "기아",
+          "orgn_eok": -57.1
+        },
+        {
+          "code": "105560",
+          "combined_eok": 121.3,
+          "foreign_eok": 176.7,
+          "name": "KB금융",
+          "orgn_eok": -55.4
+        }
+      ],
+      "sell": [
+        {
+          "code": "009150",
+          "combined_eok": -2012.0,
+          "foreign_eok": -2060.6,
+          "name": "삼성전기",
+          "orgn_eok": 48.6
+        },
+        {
+          "code": "034020",
+          "combined_eok": -759.5,
+          "foreign_eok": -771.0,
+          "name": "두산에너빌리티",
+          "orgn_eok": 11.5
+        },
+        {
+          "code": "402340",
+          "combined_eok": -938.1,
+          "foreign_eok": -1105.0,
+          "name": "SK스퀘어",
+          "orgn_eok": 166.9
+        },
+        {
+          "code": "005380",
+          "combined_eok": -598.3,
+          "foreign_eok": -630.6,
+          "name": "현대차",
+          "orgn_eok": 32.3
+        },
+        {
+          "code": "277810",
+          "combined_eok": -386.1,
+          "foreign_eok": -325.1,
+          "name": "레인보우로보틱스",
+          "orgn_eok": -61.0
+        },
+        {
+          "code": "010120",
+          "combined_eok": -276.3,
+          "foreign_eok": -277.9,
+          "name": "LS ELECTRIC",
+          "orgn_eok": 1.6
+        },
+        {
+          "code": "010140",
+          "combined_eok": -209.8,
+          "foreign_eok": -125.8,
+          "name": "삼성중공업",
+          "orgn_eok": -84.0
+        },
+        {
+          "code": "017670",
+          "combined_eok": -145.2,
+          "foreign_eok": -313.0,
+          "name": "SK텔레콤",
+          "orgn_eok": 167.8
+        },
+        {
+          "code": "012330",
+          "combined_eok": -127.7,
+          "foreign_eok": -162.2,
+          "name": "현대모비스",
+          "orgn_eok": 34.5
+        },
+        {
+          "code": "015760",
+          "combined_eok": -122.8,
+          "foreign_eok": -41.0,
+          "name": "한국전력",
+          "orgn_eok": -81.8
+        }
+      ]
+    },
+    "kosdaq": {
+      "bizdate": "20261204",
+      "foreign": 1226,
+      "institutional": -4341,
+      "personal": 3194,
+      "program_arb": -62,
+      "program_nonarb": 577,
+      "program_total": 515
+    },
+    "kosdaq_daily": [
+      {
+        "date": "26.12.04",
+        "foreign": 1226,
+        "institutional": -4341,
+        "personal": 3194
+      },
+      {
+        "date": "26.12.03",
+        "foreign": 1885,
+        "institutional": 1574,
+        "personal": -3619
+      },
+      {
+        "date": "26.12.02",
+        "foreign": 1863,
+        "institutional": -1999,
+        "personal": -413
+      },
+      {
+        "date": "26.12.01",
+        "foreign": 1485,
+        "institutional": -965,
+        "personal": -425
+      },
+      {
+        "date": "26.11.30",
+        "foreign": -872,
+        "institutional": 2881,
+        "personal": -1921
+      },
+      {
+        "date": "26.11.27",
+        "foreign": 2954,
+        "institutional": 5895,
+        "personal": -8828
+      },
+      {
+        "date": "26.11.26",
+        "foreign": -1115,
+        "institutional": 2378,
+        "personal": -1339
+      },
+      {
+        "date": "26.11.25",
+        "foreign": 165,
+        "institutional": 281,
+        "personal": -505
+      },
+      {
+        "date": "26.11.24",
+        "foreign": 1298,
+        "institutional": 2226,
+        "personal": -3407
+      },
+      {
+        "date": "26.11.23",
+        "foreign": -376,
+        "institutional": 1950,
+        "personal": -1694
+      }
+    ],
+    "kospi": {
+      "bizdate": "20261204",
+      "foreign": -9905,
+      "institutional": 4634,
+      "personal": -4133,
+      "program_arb": 1192,
+      "program_nonarb": -13152,
+      "program_total": -11961
+    },
+    "kospi_daily": [
+      {
+        "bank": 26,
+        "date": "26.12.04",
+        "finance": 6931,
+        "foreign": -9905,
+        "institutional": 4634,
+        "insurance": -388,
+        "other_corp": 9405,
+        "other_fin": 79,
+        "pension": 2570,
+        "personal": -4133,
+        "trust": -4583
+      },
+      {
+        "bank": 5,
+        "date": "26.12.03",
+        "finance": 4046,
+        "foreign": 6572,
+        "institutional": 6814,
+        "insurance": -351,
+        "other_corp": 9365,
+        "other_fin": 53,
+        "pension": 2587,
+        "personal": -22751,
+        "trust": 474
+      },
+      {
+        "bank": 49,
+        "date": "26.12.02",
+        "finance": -9399,
+        "foreign": 10197,
+        "institutional": -9737,
+        "insurance": 35,
+        "other_corp": 8861,
+        "other_fin": 69,
+        "pension": 390,
+        "personal": -9320,
+        "trust": -880
+      },
+      {
+        "bank": 3,
+        "date": "26.12.01",
+        "finance": -7247,
+        "foreign": 9571,
+        "institutional": -4366,
+        "insurance": -278,
+        "other_corp": 8716,
+        "other_fin": 49,
+        "pension": 4748,
+        "personal": -13921,
+        "trust": -1641
+      },
+      {
+        "bank": 62,
+        "date": "26.11.30",
+        "finance": -17222,
+        "foreign": 29596,
+        "institutional": -10237,
+        "insurance": -53,
+        "other_corp": 8511,
+        "other_fin": 129,
+        "pension": 2453,
+        "personal": -27870,
+        "trust": 4394
+      },
+      {
+        "bank": 22,
+        "date": "26.11.27",
+        "finance": -5634,
+        "foreign": 11625,
+        "institutional": 2190,
+        "insurance": 458,
+        "other_corp": 4101,
+        "other_fin": 125,
+        "pension": 2883,
+        "personal": -17916,
+        "trust": 4336
+      },
+      {
+        "bank": 76,
+        "date": "26.11.26",
+        "finance": 6248,
+        "foreign": -880,
+        "institutional": 7529,
+        "insurance": 374,
+        "other_corp": 4098,
+        "other_fin": -46,
+        "pension": -220,
+        "personal": -10748,
+        "trust": 1097
+      },
+      {
+        "bank": -53,
+        "date": "26.11.25",
+        "finance": 3714,
+        "foreign": -18193,
+        "institutional": 39,
+        "insurance": 362,
+        "other_corp": 4704,
+        "other_fin": -69,
+        "pension": 451,
+        "personal": 13449,
+        "trust": -4365
+      },
+      {
+        "bank": -30,
+        "date": "26.11.24",
+        "finance": 2571,
+        "foreign": 8130,
+        "institutional": 8734,
+        "insurance": -1,
+        "other_corp": 4486,
+        "other_fin": -153,
+        "pension": 3024,
+        "personal": -21350,
+        "trust": 3323
+      },
+      {
+        "bank": -27,
+        "date": "26.11.23",
+        "finance": 4695,
+        "foreign": -2560,
+        "institutional": 1758,
+        "insurance": 568,
+        "other_corp": 4334,
+        "other_fin": -312,
+        "pension": -1577,
+        "personal": -3532,
+        "trust": -1588
+      }
+    ],
+    "money_flow": {
+      "etfs": [
+        {
+          "both_buy": true,
+          "code": "229200",
+          "combined_eok": 845.5043899666666,
+          "foreign_eok": 190.51264435,
+          "grade": "B",
+          "name": "KODEX 코스닥150",
+          "orgn_eok": 654.9917456166667,
+          "price": 11605,
+          "ret_5": -2.683438155136264,
+          "trade_value_eok": 8201.27314545
+        },
+        {
+          "both_buy": true,
+          "code": "252670",
+          "combined_eok": 833.2874267666666,
+          "foreign_eok": 116.25872762,
+          "grade": "B",
+          "name": "KODEX 200선물인버스2X",
+          "orgn_eok": 717.0286991466666,
+          "price": 105,
+          "ret_5": -16.000000000000004,
+          "trade_value_eok": 12539.14359345
+        },
+        {
+          "both_buy": true,
+          "code": "114800",
+          "combined_eok": 626.9587095900001,
+          "foreign_eok": 93.94473962333333,
+          "grade": "B",
+          "name": "KODEX 인버스",
+          "orgn_eok": 533.0139699666668,
+          "price": 1253,
+          "ret_5": -7.595870206489675,
+          "trade_value_eok": 23294.23810544
+        },
+        {
+          "both_buy": true,
+          "code": "122630",
+          "combined_eok": 467.88244635,
+          "foreign_eok": 83.42359575,
+          "grade": "B",
+          "name": "KODEX 레버리지",
+          "orgn_eok": 384.4588506,
+          "price": 56890,
+          "ret_5": 13.928106538500051,
+          "trade_value_eok": 23287.29592253
+        },
+        {
+          "both_buy": false,
+          "code": "069500",
+          "combined_eok": 364.93057,
+          "foreign_eok": -177.8688264,
+          "grade": "B",
+          "name": "KODEX 200",
+          "orgn_eok": 542.7993964,
+          "price": 82330,
+          "ret_5": 7.33328987680073,
+          "trade_value_eok": 26811.76187179
+        },
+        {
+          "both_buy": true,
+          "code": "0197X0",
+          "combined_eok": 347.70095616666663,
+          "foreign_eok": 75.17831676666665,
+          "grade": "A",
+          "name": "SOL SK하이닉스선물단일종목인버스2X",
+          "orgn_eok": 272.5226394,
+          "price": 7480,
+          "ret_5": -25.53509208561473,
+          "trade_value_eok": 3435.0304097
+        },
+        {
+          "both_buy": true,
+          "code": "251340",
+          "combined_eok": 212.27067255,
+          "foreign_eok": 54.21362305,
+          "grade": "B",
+          "name": "KODEX 코스닥150선물인버스",
+          "orgn_eok": 158.0570495,
+          "price": 2695,
+          "ret_5": 1.8903591682419618,
+          "trade_value_eok": 2952.7057756
+        },
+        {
+          "both_buy": true,
+          "code": "0193T0",
+          "combined_eok": 180.26104726666668,
+          "foreign_eok": 75.09754853333334,
+          "grade": "B",
+          "name": "KODEX SK하이닉스단일종목레버리지",
+          "orgn_eok": 105.16349873333334,
+          "price": 4635,
+          "ret_5": 24.764468371467018,
+          "trade_value_eok": 3320.50154362
+        },
+        {
+          "both_buy": false,
+          "code": "0195S0",
+          "combined_eok": 77.43211666666664,
+          "foreign_eok": 113.79931333333332,
+          "grade": "S",
+          "name": "TIGER SK하이닉스단일종목레버리지",
+          "orgn_eok": -36.367196666666665,
+          "price": 3945,
+          "ret_5": 24.841772151898734,
+          "trade_value_eok": 1651.75017936
+        },
+        {
+          "both_buy": true,
+          "code": "0193L0",
+          "combined_eok": 5.491157333333334,
+          "foreign_eok": 4.1508072,
+          "grade": "B",
+          "name": "PLUS 삼성전자선물단일종목인버스2X",
+          "orgn_eok": 1.3403501333333334,
+          "price": 12540,
+          "ret_5": -12.277019937040922,
+          "trade_value_eok": 0.0
+        }
+      ],
+      "etfs_sell": [
+        {
+          "code": "360750",
+          "combined_eok": -181.0172088833333,
+          "foreign_eok": 36.60067818333333,
+          "name": "TIGER 미국S&P500",
+          "orgn_eok": -217.61788706666664,
+          "price": 23990,
+          "ret_5": -1.1333195961261033,
+          "trade_value_eok": 7916.49774699
+        },
+        {
+          "code": "233740",
+          "combined_eok": -134.22443985,
+          "foreign_eok": -39.38837895,
+          "name": "KODEX 코스닥150레버리지",
+          "orgn_eok": -94.8360609,
+          "price": 4310,
+          "ret_5": -5.58598028477546,
+          "trade_value_eok": 10940.03444451
+        },
+        {
+          "code": "379810",
+          "combined_eok": -84.07556516666668,
+          "foreign_eok": 17.23924125,
+          "name": "KODEX 미국나스닥100",
+          "orgn_eok": -101.31480641666668,
+          "price": 23560,
+          "ret_5": -0.5487547488391753,
+          "trade_value_eok": 4845.45663131
+        },
+        {
+          "code": "488080",
+          "combined_eok": -33.71170558333335,
+          "foreign_eok": 36.68967706666667,
+          "name": "TIGER 반도체TOP10레버리지",
+          "orgn_eok": -70.40138265000002,
+          "price": 15730,
+          "ret_5": 18.359668924003003,
+          "trade_value_eok": 5301.75460112
+        },
+        {
+          "code": "462330",
+          "combined_eok": -29.944644806666666,
+          "foreign_eok": -5.409422213333333,
+          "name": "KODEX 2차전지산업레버리지",
+          "orgn_eok": -24.535222593333334,
+          "price": 648,
+          "ret_5": -1.2195121951219523,
+          "trade_value_eok": 1003.49254679
+        },
+        {
+          "code": "494310",
+          "combined_eok": -29.536820000000006,
+          "foreign_eok": 78.00403333333334,
+          "name": "KODEX 반도체레버리지",
+          "orgn_eok": -107.54085333333335,
+          "price": 33405,
+          "ret_5": 9.668417596848332,
+          "trade_value_eok": 5548.92817163
+        }
+      ],
+      "stocks": [
+        {
+          "both_buy": false,
+          "code": "005930",
+          "combined_eok": 1139.295755,
+          "foreign_eok": -2492.582066,
+          "grade": "B",
+          "name": "삼성전자",
+          "orgn_eok": 3631.877821,
+          "price": 190000,
+          "ret_5": 6.085985482970413,
+          "trade_value_eok": 50898.4757325
+        },
+        {
+          "both_buy": true,
+          "code": "356680",
+          "combined_eok": 294.72208249999994,
+          "foreign_eok": 229.0710648333333,
+          "grade": "S",
+          "name": "엑스게이트",
+          "orgn_eok": 65.65101766666666,
+          "price": 31600,
+          "ret_5": 121.44358794674139,
+          "trade_value_eok": 5775.33978375
+        },
+        {
+          "both_buy": false,
+          "code": "Q530107",
+          "combined_eok": 131.40683143333334,
+          "foreign_eok": -10.843066533333335,
+          "grade": "A",
+          "name": "삼성 인버스 2X 코스닥150 선물 ETN",
+          "orgn_eok": 142.24989796666668,
+          "price": 1962,
+          "ret_5": 2.5614218504965924,
+          "trade_value_eok": 1059.84093918
+        },
+        {
+          "both_buy": false,
+          "code": "203650",
+          "combined_eok": 20.228835999999998,
+          "foreign_eok": 21.6549895,
+          "grade": "S",
+          "name": "드림시큐리티",
+          "orgn_eok": -1.4261535,
+          "price": 3585,
+          "ret_5": 59.33333333333333,
+          "trade_value_eok": 1887.29108228
+        },
+        {
+          "both_buy": true,
+          "code": "Q760027",
+          "combined_eok": 17.9050458,
+          "foreign_eok": 0.0933131,
+          "grade": "S",
+          "name": "키움 인버스 2X 전력 TOP5 ETN",
+          "orgn_eok": 17.8117327,
+          "price": 5170,
+          "ret_5": -45.86387434554974,
+          "trade_value_eok": 0.0
+        },
+        {
+          "both_buy": true,
+          "code": "Q520099",
+          "combined_eok": 15.036460083333333,
+          "foreign_eok": 0.32789104999999996,
+          "grade": "B",
+          "name": "미래에셋 인버스 2X 반도체 ETN",
+          "orgn_eok": 14.708569033333333,
+          "price": 4490,
+          "ret_5": -12.815533980582527,
+          "trade_value_eok": 1092.72667496
+        },
+        {
+          "both_buy": true,
+          "code": "Q760028",
+          "combined_eok": 13.5653551,
+          "foreign_eok": 0.0686774,
+          "grade": "A",
+          "name": "키움 인버스 2X 반도체TOP10 ETN",
+          "orgn_eok": 13.4966777,
+          "price": 3625,
+          "ret_5": -20.678336980306344,
+          "trade_value_eok": 0.0
+        },
+        {
+          "both_buy": true,
+          "code": "Q700036",
+          "combined_eok": 5.712125133333333,
+          "foreign_eok": 1.0106637,
+          "grade": "C",
+          "name": "하나 인버스 2X 반도체 ETN",
+          "orgn_eok": 4.701461433333333,
+          "price": 2905,
+          "ret_5": -12.631578947368416,
+          "trade_value_eok": 0.0
+        },
+        {
+          "both_buy": false,
+          "code": "053300",
+          "combined_eok": 5.046284099999999,
+          "foreign_eok": -3.6232848,
+          "grade": "S",
+          "name": "한국정보인증",
+          "orgn_eok": 8.6695689,
+          "price": 8420,
+          "ret_5": 47.71929824561403,
+          "trade_value_eok": 0.0
+        },
+        {
+          "both_buy": false,
+          "code": "011390",
+          "combined_eok": 0.980816,
+          "foreign_eok": 0.981288,
+          "grade": "S",
+          "name": "부산산업",
+          "orgn_eok": -0.000472,
+          "price": 50800,
+          "ret_5": 45.14285714285715,
+          "trade_value_eok": 0.0
+        }
+      ],
+      "stocks_sell": [
+        {
+          "code": "115500",
+          "combined_eok": -23.027604166666663,
+          "foreign_eok": -10.086500833333332,
+          "name": "케이씨에스",
+          "orgn_eok": -12.941103333333333,
+          "price": 13700,
+          "ret_5": 65.45893719806763,
+          "trade_value_eok": 0.0
+        },
+        {
+          "code": "331740",
+          "combined_eok": -5.5383488,
+          "foreign_eok": 3.29423,
+          "name": "아우토크립트",
+          "orgn_eok": -8.8325788,
+          "price": 5900,
+          "ret_5": 17.999999999999993,
+          "trade_value_eok": 0.0
+        },
+        {
+          "code": "456010",
+          "combined_eok": -1.2585170000000012,
+          "foreign_eok": -23.5995955,
+          "name": "아이씨티케이",
+          "orgn_eok": 22.3410785,
+          "price": 33700,
+          "ret_5": 88.79551820728291,
+          "trade_value_eok": 0.0
+        },
+        {
+          "code": "290090",
+          "combined_eok": -0.04991775,
+          "foreign_eok": -0.04991775,
+          "name": "트윔",
+          "orgn_eok": 0.0,
+          "price": 3205,
+          "ret_5": 4.227642276422761,
+          "trade_value_eok": 0.0
+        },
+        {
+          "code": "066360",
+          "combined_eok": -0.023883256666666665,
+          "foreign_eok": -0.023883256666666665,
+          "name": "체리부로",
+          "orgn_eok": 0.0,
+          "price": 1141,
+          "ret_5": -1.8072289156626509,
+          "trade_value_eok": 0.0
+        },
+        {
+          "code": "001527",
+          "combined_eok": -0.0011726,
+          "foreign_eok": -0.0011726,
+          "name": "동양2우B",
+          "orgn_eok": 0.0,
+          "price": 1500,
+          "ret_5": -59.45945945945945,
+          "trade_value_eok": 0.0
+        }
+      ]
+    },
+    "sectors": [
+      {
+        "close": 14490.0,
+        "code": "091170",
+        "date": "20261204",
+        "label": "은행",
+        "pct": -0.03449465332873405,
+        "trade_value_eok": 57.19779727,
+        "vol_ratio": 0.9394377184164369
+      },
+      {
+        "close": 6815.0,
+        "code": "140710",
+        "date": "20261204",
+        "label": "운송",
+        "pct": -0.5835156819839533,
+        "trade_value_eok": 1.28020055,
+        "vol_ratio": 0.5351221502583229
+      },
+      {
+        "close": 20285.0,
+        "code": "132030",
+        "date": "20261204",
+        "label": "금",
+        "pct": -0.58809115412889,
+        "trade_value_eok": 35.87603582,
+        "vol_ratio": 1.7045701626030594
+      },
+      {
+        "close": 7525.0,
+        "code": "157490",
+        "date": "20261204",
+        "label": "소프트웨어",
+        "pct": -2.652005174644243,
+        "trade_value_eok": 6.1052467,
+        "vol_ratio": 1.4861154236077079
+      },
+      {
+        "close": 21865.0,
+        "code": "091180",
+        "date": "20261204",
+        "label": "자동차",
+        "pct": -2.9085257548845473,
+        "trade_value_eok": 27.19285205,
+        "vol_ratio": 1.1879754392623871
+      },
+      {
+        "close": 8870.0,
+        "code": "266360",
+        "date": "20261204",
+        "label": "미디어",
+        "pct": -2.954048140043764,
+        "trade_value_eok": 1.38100825,
+        "vol_ratio": 1.0671686040899626
+      },
+      {
+        "close": 3885.0,
+        "code": "228790",
+        "date": "20261204",
+        "label": "화장품",
+        "pct": -2.9962546816479403,
+        "trade_value_eok": 204.73732083,
+        "vol_ratio": 1.0727537889833176
+      },
+      {
+        "close": 5820.0,
+        "code": "117700",
+        "date": "20261204",
+        "label": "건설",
+        "pct": -3.0,
+        "trade_value_eok": 143.82327954,
+        "vol_ratio": 1.8937185793160864
+      },
+      {
+        "close": 15525.0,
+        "code": "266420",
+        "date": "20261204",
+        "label": "헬스케어",
+        "pct": -3.1201248049921997,
+        "trade_value_eok": 2.6219092,
+        "vol_ratio": 0.49916720588587726
+      },
+      {
+        "close": 10435.0,
+        "code": "117460",
+        "date": "20261204",
+        "label": "에너지화학",
+        "pct": -4.659661946094107,
+        "trade_value_eok": 3.75437305,
+        "vol_ratio": 1.0266687855726049
+      },
+      {
+        "close": 7785.0,
+        "code": "244580",
+        "date": "20261204",
+        "label": "바이오",
+        "pct": -4.770642201834862,
+        "trade_value_eok": 65.91922064,
+        "vol_ratio": 0.8860678623873125
+      },
+      {
+        "close": 6925.0,
+        "code": "144600",
+        "date": "20261204",
+        "label": "은",
+        "pct": -4.941660947151681,
+        "trade_value_eok": 44.74278767,
+        "vol_ratio": 0.998801704740946
+      },
+      {
+        "close": 15230.0,
+        "code": "102970",
+        "date": "20261204",
+        "label": "증권",
+        "pct": -5.109034267912772,
+        "trade_value_eok": 143.27126466,
+        "vol_ratio": 0.7453924633463461
+      },
+      {
+        "close": 12185.0,
+        "code": "305720",
+        "date": "20261204",
+        "label": "2차전지",
+        "pct": -5.322455322455323,
+        "trade_value_eok": 551.68669434,
+        "vol_ratio": 1.2576261173429923
+      },
+      {
+        "close": 17930.0,
+        "code": "466920",
+        "date": "20261204",
+        "label": "조선",
+        "pct": -6.346304518150954,
+        "trade_value_eok": 382.03018909,
+        "vol_ratio": 1.8357725104073046
+      },
+      {
+        "close": 23945.0,
+        "code": "463250",
+        "date": "20261204",
+        "label": "방산우주",
+        "pct": -6.46484375,
+        "trade_value_eok": 80.30404558,
+        "vol_ratio": 1.081084225994561
+      },
+      {
+        "close": 92610.0,
+        "code": "091160",
+        "date": "20261204",
+        "label": "반도체",
+        "pct": -6.6807738814993956,
+        "trade_value_eok": 2508.35306256,
+        "vol_ratio": 1.2404209049429158
+      },
+      {
+        "close": 27280.0,
+        "code": "487240",
+        "date": "20261204",
+        "label": "AI전력",
+        "pct": -9.383823285168576,
+        "trade_value_eok": 2214.55624685,
+        "vol_ratio": 1.6539261334463475
+      }
+    ]
+  },
+  "schema_version": 1,
+  "sources": [
+    {
+      "label": "네이버 일별",
+      "url": "https://stock.naver.com/market/stock/kr/trend/trader"
+    },
+    {
+      "label": "모바일 통합",
+      "url": "https://m.stock.naver.com/domestic/index/KOSPI/total"
+    }
+  ]
+}
