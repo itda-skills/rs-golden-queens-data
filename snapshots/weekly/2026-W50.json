@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T18:16:20+09:00",
+  "is_holiday": false,
+  "market": "weekly",
+  "payload": {
+    "kosdaq_daily": [],
+    "kospi_daily": [
+      {
+        "bank": 1,
+        "date": "26.12.11",
+        "finance": -4565,
+        "foreign": -27104,
+        "institutional": -5367,
+        "insurance": 281,
+        "other_corp": 8764,
+        "other_fin": 124,
+        "pension": 2684,
+        "personal": 23706,
+        "trust": -3893
+      },
+      {
+        "bank": 3,
+        "date": "26.12.10",
+        "finance": -4120,
+        "foreign": -5429,
+        "institutional": 1575,
+        "insurance": 792,
+        "other_corp": 9536,
+        "other_fin": 113,
+        "pension": -637,
+        "personal": -5682,
+        "trust": 5423
+      },
+      {
+        "bank": 26,
+        "date": "26.12.09",
+        "finance": -3680,
+        "foreign": -9306,
+        "institutional": -3592,
+        "insurance": 173,
+        "other_corp": 9489,
+        "other_fin": 136,
+        "pension": -503,
+        "personal": 3409,
+        "trust": 256
+      },
+      {
+        "bank": 41,
+        "date": "26.12.08",
+        "finance": -950,
+        "foreign": -10520,
+        "institutional": 2850,
+        "insurance": 476,
+        "other_corp": 9192,
+        "other_fin": 124,
+        "pension": 1300,
+        "personal": -1523,
+        "trust": 1859
+      },
+      {
+        "bank": 58,
+        "date": "26.12.07",
+        "finance": -2396,
+        "foreign": -5946,
+        "institutional": -3034,
+        "insurance": -252,
+        "other_corp": 8899,
+        "other_fin": 116,
+        "pension": -644,
+        "personal": 81,
+        "trust": 84
+      },
+      {
+        "bank": 26,
+        "date": "26.12.04",
+        "finance": 7003,
+        "foreign": -10079,
+        "institutional": 4706,
+        "insurance": -388,
+        "other_corp": 9515,
+        "other_fin": 79,
+        "pension": 2570,
+        "personal": -4142,
+        "trust": -4583
+      },
+      {
+        "bank": 5,
+        "date": "26.12.03",
+        "finance": 4046,
+        "foreign": 6572,
+        "institutional": 6814,
+        "insurance": -351,
+        "other_corp": 9365,
+        "other_fin": 53,
+        "pension": 2587,
+        "personal": -22751,
+        "trust": 474
+      },
+      {
+        "bank": 49,
+        "date": "26.12.02",
+        "finance": -9399,
+        "foreign": 10197,
+        "institutional": -9737,
+        "insurance": 35,
+        "other_corp": 8861,
+        "other_fin": 69,
+        "pension": 390,
+        "personal": -9320,
+        "trust": -880
+      },
+      {
+        "bank": 3,
+        "date": "26.12.01",
+        "finance": -7247,
+        "foreign": 9571,
+        "institutional": -4366,
+        "insurance": -278,
+        "other_corp": 8716,
+        "other_fin": 49,
+        "pension": 4748,
+        "personal": -13921,
+        "trust": -1641
+      },
+      {
+        "bank": 62,
+        "date": "26.11.30",
+        "finance": -17222,
+        "foreign": 29596,
+        "institutional": -10237,
+        "insurance": -53,
+        "other_corp": 8511,
+        "other_fin": 129,
+        "pension": 2453,
+        "personal": -27870,
+        "trust": 4394
+      }
+    ],
+    "watch_5d": [
+      {
+        "pct_5d": -5.885503323490426,
+        "ticker": "QQQ"
+      },
+      {
+        "pct_5d": -11.867771085062262,
+        "ticker": "SMH"
+      },
+      {
+        "pct_5d": -8.84338595253974,
+        "ticker": "NLR"
+      },
+      {
+        "pct_5d": -1.6552616349173932,
+        "ticker": "XLE"
+      },
+      {
+        "pct_5d": -1.3651457253937904,
+        "ticker": "GLD"
+      },
+      {
+        "pct_5d": -5.441845383968169,
+        "ticker": "SLV"
+      },
+      {
+        "pct_5d": -1.7900728682727185,
+        "ticker": "ITA"
+      },
+      {
+        "pct_5d": -3.093816421699913,
+        "ticker": "XOVR"
+      }
+    ]
+  },
+  "schema_version": 1,
+  "sources": [
+    {
+      "label": "네이버 일별",
+      "url": "https://stock.naver.com/market/stock/kr/trend/trader"
+    },
+    {
+      "label": "KIS 코스닥 일별",
+      "url": "https://apiportal.koreainvestment.com/apiservice/apiservice-domestic-stock-quotations#L_3d3dd20d-a64d-44ef-a7e2-ca110a5fe72e"
+    },
+    {
+      "label": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/"
+    }
+  ],
+  "week": "2026-W50"
+}
