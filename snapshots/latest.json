@@ -3,11 +3,11 @@
     "path": "snapshots/calendar.json"
   },
   "kr": {
-    "date": "2026-12-25",
-    "path": "snapshots/kr/2026-12-25.json"
+    "date": "2026-12-28",
+    "path": "snapshots/kr/2026-12-28.json"
   },
   "schema_version": 1,
-  "updated_at": "2026-12-27T09:00:46+09:00",
+  "updated_at": "2026-12-28T18:10:46+09:00",
   "us": {
     "date": "2026-12-25",
     "path": "snapshots/us/2026-12-25.json"
