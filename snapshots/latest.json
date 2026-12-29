@@ -7,10 +7,10 @@
     "path": "snapshots/kr/2026-12-29.json"
   },
   "schema_version": 1,
-  "updated_at": "2026-12-29T18:10:55+09:00",
+  "updated_at": "2026-12-29T17:00:54-05:00",
   "us": {
-    "date": "2026-12-28",
-    "path": "snapshots/us/2026-12-28.json"
+    "date": "2026-12-29",
+    "path": "snapshots/us/2026-12-29.json"
   },
   "weekly": {
     "date": "2026-12-24",
