@@ -1,0 +1,10 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T17:00:43-05:00",
+  "is_holiday": true,
+  "market": "us",
+  "message": "[US] 2027-01-01 (금) 오늘은 휴장입니다",
+  "payload": null,
+  "schema_version": 1,
+  "sources": []
+}
